@@ -7,11 +7,11 @@ class LoginPage{
     }
 
 SetEmail(u){
-    this.elements.Email().type(u,{force:true})
+    this.elements.Email().should('be.enabled').type(u,{force:true})
 }
 
 SetPassword(p){
-    this.elements.Password().type(p,{force:true})
+    this.elements.Password().should('be.enabled').type(p,{force:true})
 }
 CliqueLogin(){
     this.elements.Login().click()

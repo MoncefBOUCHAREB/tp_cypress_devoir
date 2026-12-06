@@ -25,10 +25,10 @@ class SignUpPage{
         this.elements.SignUp1().click()
     }
     SetNom(n){
-        this.elements.Nom().type(n)
+    this.elements.Nom().should('be.enabled').type(n)
     }
     SetEmail(e){
-        this.elements.Email().type(e)
+    this.elements.Email().should('be.enabled').type(e)
     }
     CliqueSignUp2(){
         this.elements.SignUp2().click()
@@ -37,7 +37,7 @@ class SignUpPage{
         this.elements.Mr().check()
     }
     Setpassword(t){
-        this.elements.password().type(t)
+        this.elements.password().should('be.enabled').type(t)
     }
     SetDay(d){ 
         this.elements.day().select(d, { force: true }) 
@@ -53,28 +53,28 @@ class SignUpPage{
     }*/
     CocherOffers(){ this.elements.Offers().check() 
     }
-    SetFirstName(f){ this.elements.FirstName().type(f) 
+    SetFirstName(f){ this.elements.FirstName().should('be.enabled').type(f) 
     }
     SetLastName(l){ 
-        this.elements.LastName().type(l) 
+        this.elements.LastName().should('be.enabled').type(l) 
     }
     SetAddress(a){ 
-        this.elements.Address().type(a) 
+        this.elements.Address().should('be.enabled').type(a) 
     }
     SetCountry(c){
-    this.elements.Country().select(c, { force: true })
+    this.elements.Country().should('be.enabled').select(c, { force: true })
     }
     SetState(s){ 
-        this.elements.State().type(s) 
+        this.elements.State().should('be.enabled').type(s) 
     }
     SetCity(c){ 
     this.elements.City().should('be.enabled').type(c) 
     }
     SetZipcode(z){ 
-        this.elements.Zipcode().type(z) 
+        this.elements.Zipcode().should('be.enabled').type(z) 
     }
     SetNumero(n){ 
-        this.elements.Numero().type(n) 
+        this.elements.Numero().should('be.enabled').type(n) 
     }
     CliqueCreateAccount(){ 
         this.elements.CreateAccount().click() 

@@ -13,6 +13,11 @@ pipeline {
     }
 
     stages {
+        stage('Nettoyage') {
+            steps {
+                sh 'rm -rf cypress/reports cypress/screenshots cypress/videos allure-results'
+            }
+        }
         stage('Check versions') {
             steps {
                 sh 'node --version'
