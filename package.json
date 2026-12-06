@@ -10,7 +10,7 @@
     "test:tnr": "cypress run --expose \"grepTags=@TNR\"",
     "test:reg": "cypress run --expose \"grepTags=@REG\"",
     "report:merge": "mochawesome-merge cypress/reports/mochawesome/*.json > cypress/reports/report.json",
-    "report:generate": "marge cypress/reports/report.json -f report -o cypress/reports",
+    "report:generate": "marge cypress/reports/report.json -f report -o cypress/reports --inline",
     "report:allure": "allure generate allure-results --clean -o allure-report && allure open allure-report"
   },
   "keywords": [],
